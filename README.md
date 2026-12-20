@@ -75,7 +75,7 @@ Linux/macOS 用户执行：**sh start.sh**。
 
 ## 来源与授权
 
-设计参考 mzrodyu/discord-self-message-cleaner（MIT）及上传的 discord-cleaner-pin-safe-0.6.3。新项目重新实现了只读扫描适配器，移除了旧版删除功能。MIT 许可见 LICENSE。
+设计参考 mzrodyu/discord-self-message-cleaner（MIT）及上传的 discord-cleaner-pin-safe-0.6.3。新项目重新实现了只读扫描适配器，移除了旧版删除功能。MITNC-1.0 许可见 LICENSE。
 
 ---
 

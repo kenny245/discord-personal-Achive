@@ -81,7 +81,7 @@ Automated tests use a local mock AI endpoint; they do not access a real Discord 
 
 ## Inspiration and license
 
-Inspired by an earlier Discord own-message cleaner's interface. The local archive service, Vue interface, and read-only scanner have been reimplemented without deletion capabilities. Licensed under [MIT](LICENSE).
+Inspired by an earlier Discord own-message cleaner's interface. The local archive service, Vue interface, and read-only scanner have been reimplemented without deletion capabilities. Licensed under [MITNC-1.0](LICENSE).
 
 ---
 
